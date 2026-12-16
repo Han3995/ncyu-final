@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>期末報告</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app-container">
+	<header class="banner">
+		<h1 id="greeting"></h1>
+		<h3>訊息看板</h3>
+		<div class="text" id="ncyu"></div>
+		<div class="controls">
+			<button type="button" onclick="stopMsg()">停止看板</button>
+			<button type="button" onclick="resumeMsg()">重新開始</button>
+		</div>
+	</header>
+
+	<section class="showcase">
+		<div class="card">
+			<h2>角色與成</h2>
+			<p class="hint">點選下方按鈕觸發自我介紹</p>
+			<div id="member-list" class="member-list"></div>
+		</div>
+
+		<div class="card">
+			<h2>圖片輪播</h2>
+			<div id="ncyu-carousel" class="carousel-box">
+				<img id="ico" alt="NCYU 輪播圖片">
+			</div>
+		</div>
+
+		<div class="card">
+			<h2>滑鼠互動</h2>
+			<p class="hint">把滑鼠移到圖片上看看變化</p>
+			<img id="logo" src="https://han3995.github.io/ncyu/lulu 豬2.jpg" width="160" alt="ncyu">
+		</div>
+	</section>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
